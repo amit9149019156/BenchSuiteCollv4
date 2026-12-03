@@ -1,0 +1,20 @@
+cycle,task_slug,owner,coverage_pct,stage,recorded_at
+2025-Q1,sql-join-audit,alice-zhou,100,Shipped,2025-11-30
+2025-Q2,csv-schema-drift,alice-zhou,90,Shipped,2025-11-30
+2025-Q3,regex-capture,alice-zhou,30,In Progress,2025-11-30
+2025-Q4,api-pagination,bruno-k,80,Shipped,2025-11-30
+2025-Q1,webhook-replay,bruno-k,70,Shipped,2025-11-30
+2025-Q2,idempotency-key,bruno-k,60,Shipped,2025-11-30
+2025-Q3,header-merge,bruno-k,30,In Progress,2025-11-30
+2025-Q4,chart-render,chen-li,100,Shipped,2025-11-30
+2025-Q1,font-subset,chen-li,60,Shipped,2025-11-30
+2025-Q2,caption-align,chen-li,20,Scoped,2025-11-30
+2025-Q3,kpi-rollup,dara-osei,90,Shipped,2025-11-30
+2025-Q4,funnel-drop,dara-osei,80,Shipped,2025-11-30
+2025-Q1,anomaly-flag,dara-osei,30,In Progress,2025-11-30
+2025-Q2,queue-drain,evan-park,100,Shipped,2025-11-30
+2025-Q3,signal-trap,evan-park,80,Shipped,2025-11-30
+2025-Q4,lease-renew,evan-park,40,In Progress,2025-11-30
+2025-Q1,cli-scaffold,contractor-farid,90,Shipped,2025-11-30
+2025-Q2,plugin-loader,contractor-farid,70,Shipped,2025-11-30
+2025-Q3,artifact-hash,contractor-farid,10,Scoped,2025-11-30
